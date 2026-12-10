@@ -26,7 +26,9 @@ h2{font-size:clamp(1.5rem,3vw,2.2rem)}
 .flows{display:flex;gap:.5rem 2.5rem;flex-wrap:wrap}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;background:#e9efe9}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
-.plans article{padding:1rem;background:white;border:1px solid #bfcdc5;border-radius:.3rem}
+.plans article{display:flex;flex-direction:column;padding:1rem;background:white;border:1px solid #bfcdc5;border-radius:.3rem}
+.plan-cta{margin-top:auto;padding-top:.75rem}
+.secondary-dark{background:transparent;color:#145444}
 .price{font-size:1.45rem;font-weight:750}
 .price span{font-size:1rem;font-weight:500}
 form{display:grid;gap:.5rem;max-width:35rem}
